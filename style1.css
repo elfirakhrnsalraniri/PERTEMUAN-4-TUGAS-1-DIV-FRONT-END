@@ -1,0 +1,76 @@
+/* style1.css - Tugas 4 (1): Portfolio
+   Dasar dari template style2.css, warna, font, dan jarak sudah saya ubah. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4faf8;
+    color: #2b2b2b;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    width: 760px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* ---------- JUDUL ---------- */
+h1, h2 {
+    font-family: Georgia, serif;
+    color: #00695c;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 22px 0 10px 0;
+}
+
+
+/* ---------- GARIS PEMISAH ---------- */
+hr {
+    border: 1px solid #b2dfdb;
+    margin: 14px 0;
+}
+
+
+/* ---------- GAMBAR ---------- */
+.foto {
+    border: 2px solid #00695c;
+    padding: 3px;
+    margin: 0 6px 6px 0;
+}
+
+
+/* ---------- PARAGRAF ---------- */
+p {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 14px;
+    margin: 0 0 14px 0;
+}
+
+
+/* ---------- TEKS PENTING ---------- */
+strong {
+    color: #e65100;
+}
+
+.kutipan {
+    background-color: #e0f2f1;
+}
+
+
+/* ---------- TAUTAN ---------- */
+a {
+    color: #00695c;
+    font-weight: 700;
+}
